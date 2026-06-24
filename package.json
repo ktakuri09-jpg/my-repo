@@ -1,0 +1,26 @@
+{
+  "name": "my-repo",
+  "version": "1.0.0",
+  "description": "Brunch application with Vercel Analytics",
+  "main": "index.js",
+  "scripts": {
+    "start": "brunch watch --server",
+    "build": "brunch build --production",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "brunch",
+    "vercel",
+    "analytics"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  },
+  "devDependencies": {
+    "brunch": "^5.0.1",
+    "javascript-brunch": "^2.10.0",
+    "terser-brunch": "^4.1.0"
+  }
+}
